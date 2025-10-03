@@ -1,6 +1,7 @@
 import React from 'react';
 import { useLoaderData } from 'react-router';
 import User from '../User/User';
+import './Users.css'
 
 const Users = () => {
    
@@ -8,8 +9,8 @@ const Users = () => {
     console.log(users)
 
     return (
-        <div>
-            <h2>This is usera interface</h2>
+        <div className='users'>
+            {/* <h2>This is users interface</h2> */}
             {
                 users.map(user => <User key={user.id} user={user}></User>)
             }
